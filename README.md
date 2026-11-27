@@ -50,17 +50,3 @@ Os três recursos seguem o mesmo padrão:
 | DELETE | /clientes/{id}   | Apaga um cliente pelo ID     |
 
 O mesmo vale para `/produtos` e `/pedidos`.
-
-Exemplos de corpo para o POST:
-
-```json
-{"nome": "Ana Heloísa", "clienteDesde": "2026-11-27"}
-```
-
-```json
-{"nome": "Baozi de carne", "preco": 5.50, "estoque": true}
-```
-
-```json
-{"idCliente": 1, "idProduto": 1, "quantidade": 2}
-```
